@@ -220,6 +220,8 @@ http://117.156.28.119/270000001111/1110000028/index.m3u8
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn" tvg-name="ChuxiongNewsChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="地方频道",楚雄新闻频道
 http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn" tvg-name="YanbianCineseComprehensiveChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="地方频道",汉语综合频道
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="JiangsuSportsLeisureChannel.cn" tvg-name="JiangsuSportsLeisureChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/jsty.jpg" group-title="地方频道",江苏体育休闲频道
 http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY
 #EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn" tvg-name="JiangsuPublicNewsChannel.cn" tvg-logo="https://live.fanmingming.cn/tv/%E6%B1%9F%E8%8B%8F%E5%85%AC%E5%85%B1%E6%96%B0%E9%97%BB.png" group-title="地方频道",江苏公共新闻
