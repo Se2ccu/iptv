@@ -421,7 +421,7 @@ https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
 #EXTINF:-1 tvg-id="LLBNTVChinese.us" tvg-name="LLBNTVChinese.us" tvg-logo="https://i.imgur.com/C0jUDMn.png" group-title="海外频道",LLBN TV 中文
 https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="LoveNature.ca" tvg-logo="https://live.fanmingming.cn/tv/LoveNature.png" group-title="海外频道",Love Nature
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="LuxeTV.lu" tvg-name="LuxeTV.lu" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="海外频道",Luxe TV
 http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 tvg-id="Okey.my" tvg-name="Okey.my" tvg-logo="https://i.imgur.com/V2jREQ5.png" group-title="海外频道",Okey
