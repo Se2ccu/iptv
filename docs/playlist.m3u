@@ -81,6 +81,8 @@ http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/inde
 http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://live.fanmingming.cn/tv/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B22%E5%8F%B0.png" group-title="央视频道",中国教育2台
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+#EXTINF:-1 tvg-id="CETV3.cn" tvg-name="CETV3.cn" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="央视频道",中国教育电视台
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn" tvg-name="CNDFilmMiddleSchoolChannel.cn" tvg-logo="https://i.imgur.com/4uG8HsQ.png" group-title="央视频道",中央新影-中学生
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn" tvg-name="CNDFilmDiscoveryChannel.cn" tvg-logo="https://i.imgur.com/2FJfPDx.png" group-title="央视频道",中央新影-发现之旅
@@ -264,6 +266,8 @@ rtmp://splay-qukan.cztv.com/live/1792059848292249?auth_key=1886667907-3d9b01248b
 rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790
 #EXTINF:-1 tvg-id="ZhejiangEconomicChannel.cn" tvg-name="ZhejiangEconomicChannel.cn" tvg-logo="https://live.fanmingming.cn/tv/%E6%B5%99%E6%B1%9F%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png" group-title="地方频道",浙江经济生活频道
 rtmp://splay-qukan.cztv.com/live/1792060094123056?auth_key=1886668326-379148691825438db322fe5c1545be6b-0-ae4e25174445c06889d2da4cf99c48af
+#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-name="HunanEntertainmentChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="地方频道",湖南娱乐频道
+http://192.151.150.154/live/hnyl.m3u8
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn" tvg-name="HunanEconomyChannel.cn" tvg-logo="https://live.fanmingming.cn/tv/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="地方频道",湖南经视
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTINF:-1 tvg-id="ChuzhouPublicChannel.cn" tvg-name="ChuzhouPublicChannel.cn" tvg-logo="https://i.imgur.com/9JfZJRv.png" group-title="地方频道",滁州公共频道
