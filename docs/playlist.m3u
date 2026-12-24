@@ -201,7 +201,7 @@ http://117.156.28.119/270000001111/1110000149/index.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" tvg-name="HarbinComprehensiveNewsChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="地方频道",哈尔滨新闻综合频道
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn" tvg-name="HarbinMovieChannel.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="地方频道",哈尔滨电影频道
-https://stream.hrbtv.net/yspd/playlist.m3u8
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="SichuanTVWomenandChildrenChannel.cn" tvg-name="SichuanTVWomenandChildrenChannel.cn" tvg-logo="https://live.fanmingming.cn/tv/%E5%9B%9B%E5%B7%9D%E5%A6%87%E5%A5%B3%E5%84%BF%E7%AB%A5.png" group-title="地方频道",四川妇女儿童频道
 http://scgctvshow.sctv.com/hdlive/sctv7/index.m3u8
 #EXTINF:-1 tvg-id="SipingTV.cn" tvg-name="SipingTV.cn" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="地方频道",四平电视台
@@ -405,8 +405,6 @@ https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 #EXTINF:-1 tvg-id="LotusTV.mo" tvg-name="LotusTV.mo" tvg-logo="https://live.fanmingming.cn/tv/%E6%BE%B3%E9%97%A8%E8%8E%B2%E8%8A%B1.png" group-title="港澳台",澳门莲花
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
-#EXTINF:-1 tvg-id="TDMInformation.mo" tvg-name="TDMInformation.mo" tvg-logo="https://i.imgur.com/h7HfsLx.png" group-title="港澳台",澳门资讯频道
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk" tvg-name="MeiAhMovieChannel.hk" tvg-logo="https://i.imgur.com/laGiFM1.png" group-title="港澳台",美亚电影台
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 #EXTINF:-1 tvg-id="BeautifulLifeTV.tw" tvg-name="BeautifulLifeTV.tw" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="港澳台",美好人生电视
@@ -437,7 +435,7 @@ https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
 #EXTINF:-1 tvg-id="LLBNTVChinese.us" tvg-name="LLBNTVChinese.us" tvg-logo="https://i.imgur.com/C0jUDMn.png" group-title="海外频道",LLBN TV 中文
 https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="LoveNature.ca" tvg-logo="https://live.fanmingming.cn/tv/LoveNature.png" group-title="海外频道",Love Nature
-https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="LuxeTV.lu" tvg-name="LuxeTV.lu" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="海外频道",Luxe TV
 http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 tvg-id="Okey.my" tvg-name="Okey.my" tvg-logo="https://i.imgur.com/V2jREQ5.png" group-title="海外频道",Okey
